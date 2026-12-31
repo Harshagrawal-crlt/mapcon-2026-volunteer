@@ -8,7 +8,6 @@ I volunteered at the IEEE Microwaves, Antenna and Propagation Conference (MAPCON
 
 ![Certificate of Appreciation awarded to Harsh Agrawal for volunteering at IEEE MAPCON 2026](mapcon2026-certificate.png)
 
-[View the certificate (PDF)](MAPCON_2026_Harsh_Agrawal_VOLUNTEER.pdf)
 
 ## My Role
 
